@@ -15,18 +15,17 @@
     body { margin: 0; }
     main { position: relative; isolation: isolate; display: grid; min-height: 100vh; min-height: 100dvh; }
     picture { position: absolute; inset: 0; z-index: -1; }
-    img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 85% center; }
+    picture img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 85% center; }
     header { align-self: start; margin: 28vh max(6.6vw, env(safe-area-inset-left)); }
-    h1 { margin: 0; font-size: clamp(3rem, 5.8vw, 9rem); font-weight: 550; letter-spacing: -.055em; line-height: 1; }
-    p { margin: .36em 0 0; font-size: clamp(1rem, 2.15vw, 3rem); letter-spacing: -.025em; line-height: 1.2; color: #f2ece3; }
+    h1 { margin: 0; width: min(38vw, 46rem); }
+    h1 img { display: block; width: 100%; height: auto; }
     .labs-link { display: inline-flex; align-items: center; min-height: 44px; margin-top: 1rem; padding: 0 1.25rem; border-radius: 999px; background: #f2ece3; color: #171513; font-size: .9375rem; font-weight: 600; text-decoration: none; }
     .labs-link:hover { background: #fff; }
     .labs-link:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
     @media (max-aspect-ratio: 1/1) {
       header { margin: max(12svh, env(safe-area-inset-top)) 7vw 0; }
-      h1 { font-size: clamp(3rem, 12vw, 6rem); }
-      p { font-size: clamp(1.15rem, 4.8vw, 2.35rem); }
-      img { object-position: 68% 67%; }
+      h1 { width: min(100%, 40rem); }
+      picture img { object-position: 68% 67%; }
     }
     @media (min-aspect-ratio: 1/1) and (max-aspect-ratio: 3/2) {
       header { margin-top: 9vh; }
@@ -45,8 +44,7 @@
       <img src="/assets/prius-emo.webp" alt="A black Prius time machine under a parking lot light, with a Kentucky plate reading EMO." fetchpriority="high">
     </picture>
     <header>
-      <h1>Winesett</h1>
-      <p>The Time Machine Company</p>
+      <h1><img src="/assets/winesett-time-travel-logo.webp" width="2172" height="724" alt="Winesett.com — The Time Machine Company"></h1>
       <a class="labs-link" href="https://labs.winesett.com/">Explore Winesett Labs</a>
     </header>
   </main>
